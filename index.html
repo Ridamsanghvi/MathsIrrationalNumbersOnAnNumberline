@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ridam Sanghvi's Website</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+</head>
+<body>
+    <div class="app-container">
+        <header class="glass-header">
+            <h1>Ridam Sanghvi's Website</h1>
+            <h2 style="color: var(--accent); font-weight: 600; margin-bottom: 0.5rem;">Welcome to maths summer assignment</h2>
+            <p>Explore the Spiral of Theodorus and irrational numbers on the number line.</p>
+            <div class="input-group">
+                <input type="number" id="numberInput" placeholder="Enter N (e.g. 17)" min="2" max="1000">
+                <button id="drawBtn">Draw Spiral</button>
+            </div>
+        </header>
+        
+        <main class="canvas-container">
+            <canvas id="spiralCanvas"></canvas>
+        </main>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
